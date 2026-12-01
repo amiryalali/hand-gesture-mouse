@@ -24,9 +24,10 @@
 ### Project Structure
 
 ```text
-air_mouse/
+hand-gesture-mouse/
 ├── air_mouse.py          # Main application script
 ├── requirements.txt      # Python dependencies
+├── .gitignore            # Ignored local & model files
 ├── hand_landmarker.task  # Auto-downloaded on first run (ignored in Git)
 └── README.md             # Documentation (EN / FA)
 ```
@@ -47,8 +48,8 @@ air_mouse/
 
 1. **Clone the repository and enter the project folder**:
    ```bash
-   git clone https://github.com/<your-username>/air-os.git
-   cd air-os
+   git clone https://github.com/amiryalali/hand-gesture-mouse.git
+   cd hand-gesture-mouse
    ```
 
 2. **Create and activate a virtual environment** *(recommended)*:
@@ -145,6 +146,8 @@ You can tune behavior at the top of `air_mouse.py`:
 
 ---
 
+<div dir="rtl">
+
 <a id="persian"></a>
 
 ## فارسی
@@ -164,60 +167,103 @@ You can tune behavior at the top of `air_mouse.py`:
 
 ### ساختار پروژه
 
+<div dir="ltr">
+
 ```text
-air_mouse/
-├── air_mouse.py          # فایل اصلی برنامه
-├── requirements.txt      # وابستگی‌های پایتون
-├── hand_landmarker.task  # دانلود خودکار در اولین اجرا (در Git نادیده گرفته شود)
-└── README.md             # مستندات (انگلیسی / فارسی)
+hand-gesture-mouse/
+├── air_mouse.py          # Main application script
+├── requirements.txt      # Python dependencies
+├── .gitignore            # Ignored local & model files
+├── hand_landmarker.task  # Auto-downloaded on first run (ignored in Git)
+└── README.md             # Documentation (EN / FA)
 ```
+
+</div>
 
 ### پیش‌نیازها
 
 - **سیستم‌عامل**: ویندوز (پیشنهادی، با پشتیبانی از `CAP_DSHOW`)، مک یا لینوکس دارای وب‌کم فعال
 - **پایتون**: نسخه ۳.۱۰ تا ۳.۱۳
 - **کتابخانه‌ها** (`requirements.txt`):
-  ```text
-  opencv-python
-  numpy
-  pyautogui
-  mediapipe
-  ```
+
+<div dir="ltr">
+
+```text
+opencv-python
+numpy
+pyautogui
+mediapipe
+```
+
+</div>
 
 ### نصب و اجرا
 
 1. **دریافت مخزن و ورود به پوشه پروژه**:
-   ```bash
-   git clone https://github.com/<your-username>/air-os.git
-   cd air-os
-   ```
+
+<div dir="ltr">
+
+```bash
+git clone https://github.com/amiryalali/hand-gesture-mouse.git
+cd hand-gesture-mouse
+```
+
+</div>
 
 2. **ساخت و فعال‌سازی محیط مجازی** *(پیشنهادی)*:
    - **ویندوز (PowerShell / CMD)**:
-     ```bash
-     python -m venv .venv
-     .venv\Scripts\activate
-     ```
+
+<div dir="ltr">
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+</div>
+
    - **ویندوز (Git Bash)**:
-     ```bash
-     python -m venv .venv
-     source .venv/Scripts/activate
-     ```
+
+<div dir="ltr">
+
+```bash
+python -m venv .venv
+source .venv/Scripts/activate
+```
+
+</div>
+
    - **مک / لینوکس**:
-     ```bash
-     python3 -m venv .venv
-     source .venv/bin/activate
-     ```
+
+<div dir="ltr">
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+</div>
 
 3. **نصب وابستگی‌ها**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+
+<div dir="ltr">
+
+```bash
+pip install -r requirements.txt
+```
+
+</div>
 
 4. **اجرای برنامه**:
-   ```bash
-   python air_mouse.py
-   ```
+
+<div dir="ltr">
+
+```bash
+python air_mouse.py
+```
+
+</div>
+
    *(اگر چند نسخه پایتون روی ویندوز نصب دارید، می‌توانید با `py -3.13 air_mouse.py` اجرا کنید.)*
 
 ### راهنمای ژست‌های حرکتی
@@ -283,3 +329,5 @@ air_mouse/
 - **عدم موفقیت در دانلود خودکار مدل**: اینترنت یا VPN را بررسی کنید تا `hand_landmarker.task` دانلود شود، یا فایل را دستی کنار `air_mouse.py` قرار دهید.
 - **باز نشدن دوربین یا فریز شدن تصویر**: برنامه‌هایی که از وب‌کم استفاده می‌کنند (مرورگر، تماس تصویری، ضبط صفحه) را ببندید و با `C` دوربین را عوض کنید.
 - **دسترسی‌ها در مک یا لینوکس**: در صورت مسدود شدن حرکت مکان‌نما یا کلیدها، دسترسی دوربین و Accessibility/Input را برای ترمینال یا محیط کدنویسی فعال کنید.
+
+</div>
